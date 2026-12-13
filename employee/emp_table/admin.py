@@ -1,0 +1,11 @@
+from django.contrib import admin
+
+# Register your models here.
+
+from emp_table.models import details
+
+class emp_admin(admin.ModelAdmin):
+    list_display = ['emp_id','emp_name','email','salary']
+    ordering = ['emp_id']                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+
+admin.site.register(details,emp_admin)

@@ -1,0 +1,32 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Details</title>
+</head>
+<body>
+
+    <h2>Employee Details</h2>
+
+    <table border="1">
+        <tr>
+            <th>Employee ID</th>
+            <th>Employee Name</th>
+            <th>Employee Salary</th>
+            <th>Join Date</th>
+        </tr>
+
+        {% for x in data %}
+        <tr>
+            <td>{{ x.0 }}</td>
+            <td>{{ x.1 }}</td>
+            <td>{{ x.2 }}</td>
+            <td>{{ x.3 }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+</body>
+</html>
